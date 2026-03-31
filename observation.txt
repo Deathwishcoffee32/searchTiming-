@@ -1,0 +1,16 @@
+In observation.txt, answer each of the following questions with a sentence or two:
+
+When N doubles, what happens to the measured time for linear search? Does this match what Big-O predicts for O(N)?
+The linear search double just like the N.Yes, this does match the O(N) prediction.
+
+When N doubles, what happens to the measured time for binary search? Does this match what Big-O predicts for O(log N)?
+The binary search only increases by a small constant amount . yes, this does match the O(log N) prediction.
+
+At N = 1,048,576, approximately how many times faster is binary search than linear search? Show the numbers from your output.
+When N = 1,048,56 the linear search took 26,110,200 ns and the binary search took 2,560 ns. when you divide these numbers it gives
+around 10,200 so the binary search was roughly 10,000 times faster than the 1 linear search at that input size.
+
+At roughly what value of N does binary search start to clearly outperform linear search in your measurements? Why isn't binary search faster for very small N?
+The Binary search begins to clearly outperform the linear search at around  N= 1,024. Binary search isn't faster for a very small N because it carries overhead what linear
+search doesn't. Binary search computes at a midpoint then compares and decides which half to recurse into on every iteration.
+While a linear search finishes in only one or two comparisons, which makes binary search slower in the nanosecond measurements.
